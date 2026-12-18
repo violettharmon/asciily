@@ -1,0 +1,8 @@
+Third-Party Notices
+===================
+
+1. FFmpeg (ffmpeg.exe)
+   License: GNU General Public License v3 (or as provided by the build source)
+   Source / build origin: https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-essentials.zip
+   Note: If the bundled binary was modified, corresponding source code must be made available
+   under the terms of the GPLv3.
