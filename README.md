@@ -1,4 +1,8 @@
-# asciily
+<p align="center">
+  <img src="assets/logo.png" alt="asciily logo" width="120">
+</p>
+
+<h1 align="center">asciily</h1>
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
